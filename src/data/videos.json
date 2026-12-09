@@ -1,0 +1,701 @@
+{
+  "_help": [
+    "Edit this file to add or change videos. Each entry needs a real YouTube link in \"url\" and the 11-character video ID in \"id\".",
+    "Placeholders have url \"TODO: add URL\". They still appear in the plan so the app is usable, but they open a YouTube search instead of playing.",
+    "You can also paste a link into a placeholder from inside the app (Library > tap the video > Set link). That is saved on your phone only.",
+    "tags: pre-run, post-run, pre-lift, post-lift, warm-up, dynamic-warmup, activation, cool-down, recovery, resilience, station-prep, race-day, morning, bedtime, full-body, hips, ankles, calves, hamstrings, t-spine, shoulders, knees, lower-back",
+    "bodyAreas: neck, shoulders, t-spine, lower-back, hips, hip-flexors, adductors, quads, hamstrings, knees, calves, achilles, ankles, wrists",
+    "intensity: gentle | moderate | dynamic"
+  ],
+  "videos": [
+    {
+      "id": "todo-tom-merrick-1",
+      "title": "Hip flexibility follow-along routine",
+      "channel": "Tom Merrick (Bodyweight Warrior)",
+      "url": "TODO: add URL",
+      "durationMin": 15,
+      "bodyAreas": [
+        "hips",
+        "hip-flexors",
+        "adductors"
+      ],
+      "tags": [
+        "hips",
+        "recovery",
+        "post-run",
+        "post-lift"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-tom-merrick-2",
+      "title": "Full-body flexibility routine (beginner)",
+      "channel": "Tom Merrick (Bodyweight Warrior)",
+      "url": "TODO: add URL",
+      "durationMin": 20,
+      "bodyAreas": [
+        "hips",
+        "hamstrings",
+        "shoulders",
+        "t-spine"
+      ],
+      "tags": [
+        "full-body",
+        "recovery"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-tom-merrick-3",
+      "title": "Hamstring / pike flexibility follow-along",
+      "channel": "Tom Merrick (Bodyweight Warrior)",
+      "url": "TODO: add URL",
+      "durationMin": 12,
+      "bodyAreas": [
+        "hamstrings",
+        "lower-back"
+      ],
+      "tags": [
+        "hamstrings",
+        "post-run",
+        "recovery"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-tom-merrick-4",
+      "title": "Shoulder flexibility routine",
+      "channel": "Tom Merrick (Bodyweight Warrior)",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "shoulders",
+        "t-spine"
+      ],
+      "tags": [
+        "shoulders",
+        "pre-lift",
+        "post-lift"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-tom-merrick-5",
+      "title": "Ankle mobility & calf flexibility routine",
+      "channel": "Tom Merrick (Bodyweight Warrior)",
+      "url": "TODO: add URL",
+      "durationMin": 8,
+      "bodyAreas": [
+        "ankles",
+        "calves",
+        "achilles"
+      ],
+      "tags": [
+        "ankles",
+        "calves",
+        "pre-run",
+        "resilience"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-tom-merrick-6",
+      "title": "Pancake / adductor flexibility follow-along",
+      "channel": "Tom Merrick (Bodyweight Warrior)",
+      "url": "TODO: add URL",
+      "durationMin": 15,
+      "bodyAreas": [
+        "adductors",
+        "hamstrings",
+        "hips"
+      ],
+      "tags": [
+        "hips",
+        "recovery"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-ready-state-1",
+      "title": "10-minute daily mobility routine",
+      "channel": "The Ready State",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "hips",
+        "t-spine",
+        "shoulders",
+        "ankles"
+      ],
+      "tags": [
+        "full-body",
+        "morning",
+        "recovery"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-ready-state-2",
+      "title": "Post-run recovery mobility (calves & hips)",
+      "channel": "The Ready State",
+      "url": "TODO: add URL",
+      "durationMin": 12,
+      "bodyAreas": [
+        "calves",
+        "hips",
+        "quads"
+      ],
+      "tags": [
+        "post-run",
+        "recovery",
+        "calves"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-ready-state-3",
+      "title": "Low-back relief mobilisations",
+      "channel": "The Ready State",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "lower-back",
+        "hips"
+      ],
+      "tags": [
+        "lower-back",
+        "recovery"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-ready-state-4",
+      "title": "Knee pain: quad & hip mobilisations",
+      "channel": "The Ready State",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "knees",
+        "quads",
+        "hip-flexors"
+      ],
+      "tags": [
+        "knees",
+        "recovery",
+        "resilience"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-ready-state-5",
+      "title": "Thoracic spine & overhead position mobility",
+      "channel": "The Ready State",
+      "url": "TODO: add URL",
+      "durationMin": 8,
+      "bodyAreas": [
+        "t-spine",
+        "shoulders"
+      ],
+      "tags": [
+        "t-spine",
+        "shoulders",
+        "pre-lift",
+        "station-prep"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-ready-state-6",
+      "title": "Downregulation / bedtime mobility & breathing",
+      "channel": "The Ready State",
+      "url": "TODO: add URL",
+      "durationMin": 15,
+      "bodyAreas": [
+        "hips",
+        "t-spine",
+        "neck"
+      ],
+      "tags": [
+        "recovery",
+        "bedtime",
+        "race-day"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-mvmt101-1",
+      "title": "Dynamic hip mobility warm-up",
+      "channel": "Mvmt.101",
+      "url": "TODO: add URL",
+      "durationMin": 8,
+      "bodyAreas": [
+        "hips",
+        "hip-flexors",
+        "adductors"
+      ],
+      "tags": [
+        "hips",
+        "pre-lift",
+        "pre-run",
+        "warm-up",
+        "dynamic-warmup"
+      ],
+      "intensity": "dynamic"
+    },
+    {
+      "id": "todo-mvmt101-2",
+      "title": "Ankle & foot mobility routine",
+      "channel": "Mvmt.101",
+      "url": "TODO: add URL",
+      "durationMin": 7,
+      "bodyAreas": [
+        "ankles",
+        "calves",
+        "achilles"
+      ],
+      "tags": [
+        "ankles",
+        "pre-run",
+        "warm-up",
+        "resilience"
+      ],
+      "intensity": "dynamic"
+    },
+    {
+      "id": "todo-mvmt101-3",
+      "title": "Knee resilience: tibialis & VMO routine",
+      "channel": "Mvmt.101",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "knees",
+        "quads",
+        "ankles"
+      ],
+      "tags": [
+        "knees",
+        "resilience",
+        "pre-run"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-mvmt101-4",
+      "title": "90/90 hip mobility progression",
+      "channel": "Mvmt.101",
+      "url": "TODO: add URL",
+      "durationMin": 12,
+      "bodyAreas": [
+        "hips",
+        "adductors"
+      ],
+      "tags": [
+        "hips",
+        "resilience",
+        "recovery"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-mvmt101-5",
+      "title": "Full-body morning mobility flow",
+      "channel": "Mvmt.101",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "hips",
+        "t-spine",
+        "shoulders",
+        "ankles"
+      ],
+      "tags": [
+        "full-body",
+        "morning",
+        "warm-up"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-jtm-1",
+      "title": "Hip mobility follow-along",
+      "channel": "Journey to Mobility",
+      "url": "TODO: add URL",
+      "durationMin": 15,
+      "bodyAreas": [
+        "hips",
+        "hip-flexors",
+        "adductors"
+      ],
+      "tags": [
+        "hips",
+        "recovery",
+        "resilience"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-jtm-2",
+      "title": "Pre-run dynamic mobility",
+      "channel": "Journey to Mobility",
+      "url": "TODO: add URL",
+      "durationMin": 6,
+      "bodyAreas": [
+        "hips",
+        "hip-flexors",
+        "calves",
+        "ankles"
+      ],
+      "tags": [
+        "pre-run",
+        "warm-up",
+        "dynamic-warmup",
+        "activation"
+      ],
+      "intensity": "dynamic"
+    },
+    {
+      "id": "todo-jtm-3",
+      "title": "Full-body mobility routine (20 min)",
+      "channel": "Journey to Mobility",
+      "url": "TODO: add URL",
+      "durationMin": 20,
+      "bodyAreas": [
+        "hips",
+        "t-spine",
+        "shoulders",
+        "hamstrings",
+        "ankles"
+      ],
+      "tags": [
+        "full-body",
+        "recovery",
+        "resilience"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-jtm-4",
+      "title": "Thoracic spine mobility follow-along",
+      "channel": "Journey to Mobility",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "t-spine",
+        "shoulders",
+        "neck"
+      ],
+      "tags": [
+        "t-spine",
+        "recovery",
+        "pre-lift"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-jtm-5",
+      "title": "Shoulder mobility & stability routine",
+      "channel": "Journey to Mobility",
+      "url": "TODO: add URL",
+      "durationMin": 12,
+      "bodyAreas": [
+        "shoulders",
+        "t-spine",
+        "wrists"
+      ],
+      "tags": [
+        "shoulders",
+        "resilience",
+        "pre-lift"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-squat-u-1",
+      "title": "Squat warm-up routine",
+      "channel": "Squat University",
+      "url": "TODO: add URL",
+      "durationMin": 8,
+      "bodyAreas": [
+        "hips",
+        "ankles",
+        "knees",
+        "t-spine"
+      ],
+      "tags": [
+        "pre-lift",
+        "warm-up",
+        "dynamic-warmup",
+        "hips",
+        "station-prep"
+      ],
+      "intensity": "dynamic"
+    },
+    {
+      "id": "todo-squat-u-2",
+      "title": "Ankle mobility fixes (knee-to-wall)",
+      "channel": "Squat University",
+      "url": "TODO: add URL",
+      "durationMin": 6,
+      "bodyAreas": [
+        "ankles",
+        "calves"
+      ],
+      "tags": [
+        "ankles",
+        "pre-run",
+        "pre-lift",
+        "resilience"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-squat-u-3",
+      "title": "Knee pain: patellar tendon / lunge prep",
+      "channel": "Squat University",
+      "url": "TODO: add URL",
+      "durationMin": 8,
+      "bodyAreas": [
+        "knees",
+        "quads"
+      ],
+      "tags": [
+        "knees",
+        "resilience",
+        "station-prep"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-squat-u-4",
+      "title": "Achilles & calf resilience program",
+      "channel": "Squat University",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "achilles",
+        "calves"
+      ],
+      "tags": [
+        "calves",
+        "resilience",
+        "pre-run"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-squat-u-5",
+      "title": "Low-back pain: McGill big 3 style core",
+      "channel": "Squat University",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "lower-back",
+        "hips"
+      ],
+      "tags": [
+        "lower-back",
+        "resilience",
+        "station-prep",
+        "activation"
+      ],
+      "intensity": "moderate"
+    },
+    {
+      "id": "todo-squat-u-6",
+      "title": "Shoulder warm-up for overhead work",
+      "channel": "Squat University",
+      "url": "TODO: add URL",
+      "durationMin": 6,
+      "bodyAreas": [
+        "shoulders",
+        "t-spine",
+        "wrists"
+      ],
+      "tags": [
+        "shoulders",
+        "pre-lift",
+        "warm-up",
+        "station-prep"
+      ],
+      "intensity": "dynamic"
+    },
+    {
+      "id": "todo-mady-1",
+      "title": "Stretching after running",
+      "channel": "Mady Morrison",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "calves",
+        "hamstrings",
+        "quads",
+        "hip-flexors"
+      ],
+      "tags": [
+        "post-run",
+        "cool-down",
+        "recovery"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-mady-2",
+      "title": "Full-body stretch for recovery",
+      "channel": "Mady Morrison",
+      "url": "TODO: add URL",
+      "durationMin": 20,
+      "bodyAreas": [
+        "hips",
+        "hamstrings",
+        "lower-back",
+        "shoulders"
+      ],
+      "tags": [
+        "recovery",
+        "full-body",
+        "cool-down"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-mady-3",
+      "title": "Yoga for lower-back relief",
+      "channel": "Mady Morrison",
+      "url": "TODO: add URL",
+      "durationMin": 15,
+      "bodyAreas": [
+        "lower-back",
+        "hips"
+      ],
+      "tags": [
+        "lower-back",
+        "recovery"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-mady-4",
+      "title": "Morning yoga / mobility flow",
+      "channel": "Mady Morrison",
+      "url": "TODO: add URL",
+      "durationMin": 10,
+      "bodyAreas": [
+        "t-spine",
+        "hips",
+        "hamstrings"
+      ],
+      "tags": [
+        "morning",
+        "full-body",
+        "race-day"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-mady-5",
+      "title": "Hip opener stretch (deep)",
+      "channel": "Mady Morrison",
+      "url": "TODO: add URL",
+      "durationMin": 25,
+      "bodyAreas": [
+        "hips",
+        "hip-flexors",
+        "adductors"
+      ],
+      "tags": [
+        "hips",
+        "recovery"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-adriene-1",
+      "title": "Yoga for runners",
+      "channel": "Yoga With Adriene",
+      "url": "TODO: add URL",
+      "durationMin": 15,
+      "bodyAreas": [
+        "hamstrings",
+        "calves",
+        "hips",
+        "quads"
+      ],
+      "tags": [
+        "post-run",
+        "recovery",
+        "cool-down"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-adriene-2",
+      "title": "Yoga for tight hips",
+      "channel": "Yoga With Adriene",
+      "url": "TODO: add URL",
+      "durationMin": 20,
+      "bodyAreas": [
+        "hips",
+        "hip-flexors"
+      ],
+      "tags": [
+        "hips",
+        "recovery"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-adriene-3",
+      "title": "Bedtime yoga",
+      "channel": "Yoga With Adriene",
+      "url": "TODO: add URL",
+      "durationMin": 20,
+      "bodyAreas": [
+        "lower-back",
+        "hips",
+        "neck"
+      ],
+      "tags": [
+        "recovery",
+        "bedtime"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-adriene-4",
+      "title": "Yoga for neck & shoulder relief",
+      "channel": "Yoga With Adriene",
+      "url": "TODO: add URL",
+      "durationMin": 15,
+      "bodyAreas": [
+        "neck",
+        "shoulders",
+        "t-spine"
+      ],
+      "tags": [
+        "shoulders",
+        "recovery"
+      ],
+      "intensity": "gentle"
+    },
+    {
+      "id": "todo-adriene-5",
+      "title": "Yoga for athletes / post-workout",
+      "channel": "Yoga With Adriene",
+      "url": "TODO: add URL",
+      "durationMin": 25,
+      "bodyAreas": [
+        "hips",
+        "hamstrings",
+        "shoulders",
+        "t-spine"
+      ],
+      "tags": [
+        "post-lift",
+        "recovery",
+        "full-body",
+        "cool-down"
+      ],
+      "intensity": "gentle"
+    }
+  ]
+}
