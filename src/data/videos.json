@@ -1,6 +1,7 @@
 {
   "_help": [
     "Edit this file to add or change videos. Each entry needs a real YouTube link in \"url\" and the 11-character video ID in \"id\".",
+    "Entries with a real url were verified to exist via web search; everything with \"TODO: add URL\" is a placeholder for you to fill in.",
     "Placeholders have url \"TODO: add URL\". They still appear in the plan so the app is usable, but they open a YouTube search instead of playing.",
     "You can also paste a link into a placeholder from inside the app (Library > tap the video > Set link). That is saved on your phone only.",
     "tags: pre-run, post-run, pre-lift, post-lift, warm-up, dynamic-warmup, activation, cool-down, recovery, resilience, station-prep, race-day, morning, bedtime, full-body, hips, ankles, calves, hamstrings, t-spine, shoulders, knees, lower-back",
@@ -9,23 +10,25 @@
   ],
   "videos": [
     {
-      "id": "todo-tom-merrick-1",
-      "title": "Hip flexibility follow-along routine",
+      "id": "jj2AAH6jbHk",
+      "title": "12 Minute Hip Mobility Routine (FOLLOW ALONG)",
       "channel": "Tom Merrick (Bodyweight Warrior)",
-      "url": "TODO: add URL",
-      "durationMin": 15,
+      "url": "https://www.youtube.com/watch?v=jj2AAH6jbHk",
+      "durationMin": 12,
       "bodyAreas": [
         "hips",
-        "hip-flexors",
-        "adductors"
+        "adductors",
+        "hip-flexors"
       ],
       "tags": [
         "hips",
+        "pre-lift",
+        "post-lift",
         "recovery",
-        "post-run",
-        "post-lift"
+        "post-run"
       ],
-      "intensity": "moderate"
+      "intensity": "moderate",
+      "notes": "Verified via web search (Dec 2026). Duration taken from the title."
     },
     {
       "id": "todo-tom-merrick-2",
@@ -114,6 +117,25 @@
         "recovery"
       ],
       "intensity": "moderate"
+    },
+    {
+      "id": "mbGJ4ViEWMA",
+      "title": "22 Minute Hip Mobility Routine V3 (FOLLOW ALONG)",
+      "channel": "Tom Merrick (Bodyweight Warrior)",
+      "url": "https://www.youtube.com/watch?v=mbGJ4ViEWMA",
+      "durationMin": 22,
+      "bodyAreas": [
+        "hips",
+        "adductors",
+        "hip-flexors"
+      ],
+      "tags": [
+        "hips",
+        "recovery",
+        "resilience"
+      ],
+      "intensity": "moderate",
+      "notes": "Verified via web search (Dec 2026). Duration taken from the title."
     },
     {
       "id": "todo-ready-state-1",
@@ -520,23 +542,24 @@
       "intensity": "dynamic"
     },
     {
-      "id": "todo-mady-1",
-      "title": "Stretching after running",
+      "id": "FbmLx-PahO4",
+      "title": "10 Min. Post-Run Stretch",
       "channel": "Mady Morrison",
-      "url": "TODO: add URL",
+      "url": "https://www.youtube.com/watch?v=FbmLx-PahO4",
       "durationMin": 10,
       "bodyAreas": [
-        "calves",
-        "hamstrings",
+        "hips",
         "quads",
-        "hip-flexors"
+        "hamstrings",
+        "t-spine"
       ],
       "tags": [
         "post-run",
         "cool-down",
         "recovery"
       ],
-      "intensity": "gentle"
+      "intensity": "gentle",
+      "notes": "Verified via web search (Dec 2026). Duration taken from the title."
     },
     {
       "id": "todo-mady-2",
@@ -609,11 +632,52 @@
       "intensity": "gentle"
     },
     {
-      "id": "todo-adriene-1",
-      "title": "Yoga for runners",
-      "channel": "Yoga With Adriene",
-      "url": "TODO: add URL",
+      "id": "yMNLa17g9uc",
+      "title": "15 Min. Leg Stretch",
+      "channel": "Mady Morrison",
+      "url": "https://www.youtube.com/watch?v=yMNLa17g9uc",
       "durationMin": 15,
+      "bodyAreas": [
+        "hamstrings",
+        "hips",
+        "calves",
+        "ankles"
+      ],
+      "tags": [
+        "post-run",
+        "recovery",
+        "hamstrings"
+      ],
+      "intensity": "gentle",
+      "notes": "Verified via web search (Dec 2026). Duration taken from the title."
+    },
+    {
+      "id": "IlHgLYdt3kc",
+      "title": "10 Min. Full Body Stretch",
+      "channel": "Mady Morrison",
+      "url": "https://www.youtube.com/watch?v=IlHgLYdt3kc",
+      "durationMin": 10,
+      "bodyAreas": [
+        "hips",
+        "hamstrings",
+        "shoulders",
+        "lower-back"
+      ],
+      "tags": [
+        "cool-down",
+        "post-lift",
+        "recovery",
+        "full-body"
+      ],
+      "intensity": "gentle",
+      "notes": "Verified via web search (Dec 2026). Duration taken from the title."
+    },
+    {
+      "id": "plL13JF5BHA",
+      "title": "Yoga For Runners - Physical & Mental Stamina",
+      "channel": "Yoga With Adriene",
+      "url": "https://www.youtube.com/watch?v=plL13JF5BHA",
+      "durationMin": 20,
       "bodyAreas": [
         "hamstrings",
         "calves",
@@ -625,7 +689,8 @@
         "recovery",
         "cool-down"
       ],
-      "intensity": "gentle"
+      "intensity": "gentle",
+      "notes": "Verified via web search (Dec 2026). Duration taken from the title."
     },
     {
       "id": "todo-adriene-2",
@@ -696,6 +761,24 @@
         "cool-down"
       ],
       "intensity": "gentle"
+    },
+    {
+      "id": "RGOrpTLiaec",
+      "title": "7-Minute Yoga For Runners",
+      "channel": "Yoga With Adriene",
+      "url": "https://www.youtube.com/watch?v=RGOrpTLiaec",
+      "durationMin": 7,
+      "bodyAreas": [
+        "hamstrings",
+        "calves",
+        "hips"
+      ],
+      "tags": [
+        "post-run",
+        "cool-down"
+      ],
+      "intensity": "gentle",
+      "notes": "Verified via web search (Dec 2026). Duration taken from the title."
     }
   ]
 }

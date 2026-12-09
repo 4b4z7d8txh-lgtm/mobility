@@ -5,6 +5,7 @@ import { EventFields, MinutesPicker, ScheduleEditor } from '../components/Settin
 import { Button } from '../components/ui';
 import { DEFAULT_SETTINGS } from '../data/defaults';
 import { getSettings, saveSettings } from '../db/db';
+import { useSettings } from '../hooks/useData';
 import type { Settings } from '../types';
 
 const STEPS = ['Safety first', 'Your race', 'Your week', 'Time'];
@@ -15,10 +16,17 @@ export default function Onboarding() {
   const [s, setS] = useState<Settings>(DEFAULT_SETTINGS);
   useEffect(() => void getSettings().then(setS), []);
   const set = (p: Partial<Settings>) => setS((cur) => ({ ...cur, ...p }));
+  const live = useSettings();
+  const [saving, setSaving] = useState(false);
+
+  // Navigate only once the live settings show onboarded, so the router guard doesn't bounce back here.
+  useEffect(() => {
+    if (saving && live?.onboarded) nav('/', { replace: true });
+  }, [saving, live, nav]);
 
   const finish = async () => {
     await saveSettings({ ...s, onboarded: true, disclaimerAccepted: true });
-    nav('/', { replace: true });
+    setSaving(true);
   };
 
   return (
