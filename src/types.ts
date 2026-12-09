@@ -60,6 +60,8 @@ export interface Settings {
   onboarded: boolean;
   sound: boolean;
   vibration: boolean;
+  /** testId → YouTube link for the optional demo video of each mobility-screen test. */
+  screenDemos?: Record<string, string>;
 }
 
 export type Phase =

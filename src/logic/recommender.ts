@@ -128,8 +128,8 @@ export function scoreVideo(v: Video, c: ScoreContext): number | null {
 
   // Fit to available time.
   const ratio = v.durationMin / Math.max(c.targetMin, 1);
-  score -= Math.abs(1 - ratio) * 2;
-  if (ratio > 1.6) score -= 2;
+  score -= Math.abs(1 - ratio) * 3;
+  if (ratio > 1.3) score -= (ratio - 1.3) * 6; // running over your time is worse than finishing early
 
   if (c.recentIds.has(v.id)) score -= 1.5;
   if (!isPlaceholder(v)) score += 0.75;
@@ -166,8 +166,8 @@ export function recommendDay(input: RecommendInput): DayRecommendation {
   const total = dayMinutes(settings, dayType, phase, date);
 
   let templates = phase.phase === 'recovery' ? RECOVERY_TEMPLATE : DAY_TEMPLATES[dayType];
-  // Very short days: just the most important slot.
-  if (total < 8 && templates.length > 1) {
+  // Short days (under 12 min): just the most important slot, so you're not doing two 4-minute fragments.
+  if (total < 12 && templates.length > 1) {
     const top = [...templates].sort((a, b) => b.share - a.share)[0];
     templates = [{ ...top, share: 1 }];
   }

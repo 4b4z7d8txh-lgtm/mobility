@@ -38,12 +38,12 @@ export const RACE_ROUTINES: Routine[] = [
   },
   {
     id: 'warmup',
-    title: 'Pre-race warm-up (≈18 min)',
+    title: 'Pre-race warm-up',
     when: 'Start 30–40 min before your wave',
     summary: 'Raise, mobilise, activate, then prime. Finish 5–10 min before the start.',
     videoTags: ['dynamic-warmup', 'pre-run'],
     steps: [
-      s('Easy jog or bike', 240, 'Conversational pace'),
+      s('Easy jog or bike', 300, 'Conversational pace'),
       s('Leg swings – front/back', 40, '10 per leg'),
       s('Leg swings – side to side', 40, '10 per leg'),
       s('World’s greatest stretch', 60, '3 per side'),
